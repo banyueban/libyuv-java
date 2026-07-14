@@ -1,0 +1,4 @@
+/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64/CMakeFiles/yuv.dir
+/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64/CMakeFiles/yuv_java.dir
+/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64/CMakeFiles/edit_cache.dir
+/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64/CMakeFiles/rebuild_cache.dir

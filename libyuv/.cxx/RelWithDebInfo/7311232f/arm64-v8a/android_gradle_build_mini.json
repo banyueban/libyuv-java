@@ -1,0 +1,33 @@
+{
+  "buildFiles": [
+    "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/yire/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/arm64-v8a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/yire/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/arm64-v8a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "yuv::@6890427a1f51a3e7e1df": {
+      "artifactName": "yuv",
+      "abi": "arm64-v8a",
+      "output": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/arm64-v8a/libyuv.a",
+      "runtimeFiles": []
+    },
+    "yuv_java::@6890427a1f51a3e7e1df": {
+      "artifactName": "yuv_java",
+      "abi": "arm64-v8a",
+      "output": "/Volumes/Data/dev/libyuv-java/libyuv/build/intermediates/cxx/RelWithDebInfo/7311232f/obj/arm64-v8a/libyuv_java.so",
+      "runtimeFiles": []
+    }
+  }
+}

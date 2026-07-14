@@ -1,0 +1,45 @@
+{
+  "buildFiles": [
+    "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/Users/yire/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/Users/yire/Library/Android/sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "yuv::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "yuv",
+      "output": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/x86_64/libyuv.a"
+    },
+    "yuv_java::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "x86_64",
+      "artifactName": "yuv_java",
+      "output": "/Volumes/Data/dev/libyuv-java/libyuv/build/intermediates/cxx/RelWithDebInfo/7311232f/obj/x86_64/libyuv_java.so",
+      "runtimeFiles": []
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cc",
+    "cpp"
+  ]
+}

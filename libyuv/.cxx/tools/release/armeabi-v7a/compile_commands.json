@@ -1,0 +1,257 @@
+[
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare_common.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_common.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_common.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare_gcc.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_gcc.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_gcc.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare_msa.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_msa.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_msa.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare_win.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_win.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_win.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_argb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_argb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_argb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_from.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_from.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_from.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_from_argb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_from_argb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_from_argb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_jpeg.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_jpeg.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_jpeg.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_to_argb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_to_argb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_to_argb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/convert_to_i420.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_to_i420.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/convert_to_i420.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/cpu_id.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/cpu_id.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/cpu_id.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/mjpeg_decoder.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/mjpeg_decoder.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/mjpeg_decoder.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/mjpeg_validate.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/mjpeg_validate.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/mjpeg_validate.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/planar_functions.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/planar_functions.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/planar_functions.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_any.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_any.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_any.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_argb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_argb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_argb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_common.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_common.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_common.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_gcc.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_gcc.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_gcc.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_lsx.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_lsx.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_lsx.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_msa.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_msa.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_msa.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_win.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_win.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_win.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_any.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_any.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_any.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_common.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_common.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_common.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_gcc.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_gcc.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_gcc.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_lasx.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_lasx.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_lasx.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_lsx.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_lsx.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_lsx.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_msa.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_msa.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_msa.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_rvv.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_rvv.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_rvv.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_win.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_win.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_win.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_any.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_any.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_any.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_argb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_argb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_argb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_common.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_common.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_common.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_gcc.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_gcc.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_gcc.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_lsx.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_lsx.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_lsx.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_msa.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_msa.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_msa.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_rgb.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_rgb.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_rgb.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_rvv.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_rvv.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_rvv.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_uv.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_uv.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_uv.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_win.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_win.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_win.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/video_common.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/video_common.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/video_common.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/compare_neon.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_neon.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/compare_neon.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/rotate_neon.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_neon.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/rotate_neon.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/row_neon.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_neon.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/row_neon.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv.dir/libyuv_source/scale_neon.cc.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_neon.cc",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_source/scale_neon.cc"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -Dyuv_java_EXPORTS -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv_java.dir/libyuv_jni.cpp.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_jni.cpp",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_jni.cpp"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -Dyuv_java_EXPORTS -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv_java.dir/bitmap_util.cpp.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/bitmap_util.cpp",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/bitmap_util.cpp"
+},
+{
+  "directory": "/Volumes/Data/dev/libyuv-java/libyuv/.cxx/RelWithDebInfo/7311232f/armeabi-v7a",
+  "command": "/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=armv7-none-linux-androideabi23 --sysroot=/Users/yire/Library/Android/sdk/ndk/27.0.12077973/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -DLIBYUV_DISABLE_NEON_DOTPROD -DLIBYUV_DISABLE_NEON_I8MM -DLIBYUV_DISABLE_SME -DLIBYUV_DISABLE_SVE -DLIBYUV_NEON=1 -Dyuv_java_EXPORTS -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/libyuv_include -I/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security   -O2 -g -DNDEBUG -fPIC -o CMakeFiles/yuv_java.dir/yuv_util.cpp.o -c /Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/yuv_util.cpp",
+  "file": "/Volumes/Data/dev/libyuv-java/libyuv/src/main/cpp/yuv_util.cpp"
+}
+]
