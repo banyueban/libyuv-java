@@ -98,6 +98,27 @@ final class YuvConverter {
             int mirror
     );
 
+    // ─── Bitmap crop (writes directly to dst Bitmap) ─────────────────
+
+    /**
+     * Crop a region from a Bitmap into a new Bitmap.
+     *
+     * @param srcBitmap source Bitmap (ARGB_8888)
+     * @param dstBitmap destination Bitmap (ARGB_8888), sized to cropW × cropH
+     * @param cropX     left X coordinate of the crop region
+     * @param cropY     top Y coordinate of the crop region
+     * @param cropW     width of the crop region
+     * @param cropH     height of the crop region
+     */
+    native static void nativeCropBitmap(
+            @NonNull Bitmap srcBitmap,
+            @NonNull Bitmap dstBitmap,
+            int cropX,
+            int cropY,
+            int cropW,
+            int cropH
+    );
+
     // ─── Utility ─────────────────────────────────────────────────────
 
     /**

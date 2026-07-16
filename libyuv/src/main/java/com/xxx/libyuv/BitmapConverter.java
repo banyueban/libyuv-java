@@ -57,4 +57,16 @@ final class BitmapConverter {
         YuvConverter.nativeMirrorBitmap(source, dst, mirror.getValue());
         return dst;
     }
+
+    @NonNull
+    static Bitmap crop(@NonNull Bitmap source, int cropX, int cropY, int cropW, int cropH) {
+        if (source.getConfig() != Bitmap.Config.ARGB_8888) {
+            source = source.copy(Bitmap.Config.ARGB_8888, false);
+        }
+
+        Bitmap dst = Bitmap.createBitmap(cropW, cropH, Bitmap.Config.ARGB_8888);
+
+        YuvConverter.nativeCropBitmap(source, dst, cropX, cropY, cropW, cropH);
+        return dst;
+    }
 }

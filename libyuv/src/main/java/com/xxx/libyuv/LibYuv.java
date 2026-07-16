@@ -157,6 +157,28 @@ public final class LibYuv {
             int width,
             int height,
             @Nullable ConvertOptions options) {
+        return fromNV21(nv21, width, height, options, null);
+    }
+
+    /**
+     * Convert NV21 byte array to ARGB_8888 Bitmap, reusing an existing Bitmap.
+     *
+     * <p>JNI writes directly into Bitmap pixel buffer — no intermediate allocation.
+     *
+     * @param nv21        NV21 image data
+     * @param width       image width in pixels
+     * @param height      image height in pixels
+     * @param options     conversion options. Pass {@code null} for direct conversion.
+     * @param reuseBitmap existing Bitmap to reuse. If null or incompatible, a new one is created.
+     * @return ARGB_8888 Bitmap (may be the reuseBitmap if compatible)
+     */
+    @NonNull
+    public static Bitmap fromNV21(
+            @NonNull byte[] nv21,
+            int width,
+            int height,
+            @Nullable ConvertOptions options,
+            @Nullable Bitmap reuseBitmap) {
 
         if (nv21 == null) {
             throw new IllegalArgumentException("NV21 data must not be null");
@@ -177,8 +199,16 @@ public final class LibYuv {
             outHeight = rotated[1];
         }
 
-        // Create Bitmap — JNI will write directly into its pixel buffer
-        Bitmap bitmap = Bitmap.createBitmap(outWidth, outHeight, Bitmap.Config.ARGB_8888);
+        // Reuse or create Bitmap — JNI writes directly into its pixel buffer
+        final Bitmap bitmap;
+        if (reuseBitmap != null
+                && reuseBitmap.getWidth() == outWidth
+                && reuseBitmap.getHeight() == outHeight
+                && reuseBitmap.getConfig() == Bitmap.Config.ARGB_8888) {
+            bitmap = reuseBitmap;
+        } else {
+            bitmap = Bitmap.createBitmap(outWidth, outHeight, Bitmap.Config.ARGB_8888);
+        }
 
         int rotation = 0;
         int scaleMode = 2;
@@ -255,5 +285,36 @@ public final class LibYuv {
         if (mirror == null) throw new IllegalArgumentException("MirrorMode must not be null");
         if (mirror == MirrorMode.NONE) return bitmap;
         return BitmapConverter.mirror(bitmap, mirror);
+    }
+
+    // ─── Bitmap Crop ────────────────────────────────────────────────
+
+    /**
+     * Crop a rectangular region from a Bitmap.
+     *
+     * <p>Uses native libyuv ARGBCopy (memcpy-based row copy) under the hood.
+     *
+     * @param bitmap source Bitmap (ARGB_8888)
+     * @param x      left coordinate of crop region (inclusive)
+     * @param y      top coordinate of crop region (inclusive)
+     * @param width  width of crop region
+     * @param height height of crop region
+     * @return new cropped ARGB_8888 Bitmap
+     * @throws IllegalArgumentException if crop region is out of bounds
+     */
+    @NonNull
+    public static Bitmap crop(@NonNull Bitmap bitmap, int x, int y, int width, int height) {
+        if (bitmap == null) throw new IllegalArgumentException("Bitmap must not be null");
+        if (x < 0 || y < 0
+                || x + width > bitmap.getWidth()
+                || y + height > bitmap.getHeight()) {
+            throw new IllegalArgumentException("Crop region out of bounds: "
+                    + "bitmap=" + bitmap.getWidth() + "x" + bitmap.getHeight()
+                    + ", crop=[" + x + "," + y + " " + width + "x" + height + "]");
+        }
+        if (width <= 0 || height <= 0) {
+            throw new IllegalArgumentException("Crop dimensions must be positive");
+        }
+        return BitmapConverter.crop(bitmap, x, y, width, height);
     }
 }
