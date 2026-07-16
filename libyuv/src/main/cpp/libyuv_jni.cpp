@@ -365,6 +365,60 @@ Java_com_xxx_libyuv_YuvConverter_nativeRotateNV21(
     return result;
 }
 
+// ─── nativeCropBitmap ──────────────────────────────────────────────
+// Writes directly into dst Bitmap pixels
+
+extern "C"
+JNIEXPORT void JNICALL
+Java_com_xxx_libyuv_YuvConverter_nativeCropBitmap(
+        JNIEnv *env,
+        jclass /* clazz */,
+        jobject srcBitmap,
+        jobject dstBitmap,
+        jint cropX,
+        jint cropY,
+        jint cropW,
+        jint cropH) {
+
+    if (srcBitmap == NULL || dstBitmap == NULL) {
+        throwIllegalArgumentException(env, "Bitmaps must not be null");
+        return;
+    }
+
+    AndroidBitmapInfo srcInfo, dstInfo;
+    uint8_t *srcPixels = lockBitmapPixels(env, srcBitmap, &srcInfo);
+    if (srcPixels == NULL) return;
+    uint8_t *dstPixels = lockBitmapPixels(env, dstBitmap, &dstInfo);
+    if (dstPixels == NULL) {
+        unlockBitmapPixels(env, srcBitmap);
+        return;
+    }
+
+    // Validate crop region
+    if (cropX < 0 || cropY < 0
+            || cropX + cropW > (int) srcInfo.width
+            || cropY + cropH > (int) srcInfo.height) {
+        unlockBitmapPixels(env, srcBitmap);
+        unlockBitmapPixels(env, dstBitmap);
+        throwIllegalArgumentException(env, "Crop region out of bitmap bounds");
+        return;
+    }
+
+    // Copy rows from the source crop region into destination
+    int bytesPerRow = cropW * 4;
+    const uint8_t *srcRow = srcPixels + (cropY * srcInfo.stride) + (cropX * 4);
+    uint8_t *dstRow = dstPixels;
+
+    for (int row = 0; row < cropH; row++) {
+        memcpy(dstRow, srcRow, bytesPerRow);
+        srcRow += srcInfo.stride;
+        dstRow += dstInfo.stride;
+    }
+
+    unlockBitmapPixels(env, srcBitmap);
+    unlockBitmapPixels(env, dstBitmap);
+}
+
 // ─── nativeRotateBitmap ─────────────────────────────────────────────
 // Writes directly into dst Bitmap pixels
 
