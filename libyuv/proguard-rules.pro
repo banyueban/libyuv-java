@@ -1,25 +1,32 @@
-# Add project specific ProGuard rules here.
-# By default, the flags in this file are appended to flags specified
-# in the Android SDK tools proguard.
+# ── libyuv-java 库自身混淆规则 ─────────────────────────────────
+# 此文件仅供库模块构建时使用，不会打包进 AAR
 
-# Keep native methods
+# 保留 native 方法
 -keepclasseswithmembernames class * {
     native <methods>;
 }
 
-# Keep LibYuv public API
+# 保留 LibYuv 公开 API
 -keep public class com.xxx.libyuv.LibYuv {
     public *;
 }
 
-# Keep ConvertOptions
+# 保留 ConvertOptions 及 Builder
 -keep public class com.xxx.libyuv.ConvertOptions {
     public *;
 }
+-keep public class com.xxx.libyuv.ConvertOptions$Builder {
+    public *;
+}
 
-# Keep enum values
+# 保留枚举
 -keepclassmembers class com.xxx.libyuv.* extends java.lang.Enum {
     <fields>;
     public static **[] values();
     public static ** valueOf(java.lang.String);
+}
+
+# 保留 YuvConverter（JNI 通过类名定位 native 方法）
+-keep class com.xxx.libyuv.YuvConverter {
+    *;
 }
